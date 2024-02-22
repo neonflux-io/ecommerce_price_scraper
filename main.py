@@ -7,6 +7,8 @@ import datetime
 import argparse
 
 
+import utils.transport
+import utils.session
 def process_dataset(df, promo_price, product_name):
     df = df[['platform', 'merchant', 'product_name', 'price', 'url']]
     df = df.reset_index(drop=True)
